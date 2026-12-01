@@ -16,7 +16,7 @@
 
 <p align="center">
   📍 Helsinki, Finland • 🌍 Remote & Hybrid Ready 
-  <br/>• 📫 <a href="mailto:jessejzee@gmail.com">Email Me</a> • <a href="https://www.linkedin.com/in/jessemwangi">LinkedIn</a> • <a href="https://jesse.techsynergy.io">Portfolio</a>
+  <br/>• 📫 <a href="mailto:jessejzee@gmail.com">Email Me</a> • <a href="https://www.linkedin.com/in/jesse-mwangi">LinkedIn</a> • <a href="https://jesse.techsynergy.io">Portfolio</a>
 </p>
 
 ---
